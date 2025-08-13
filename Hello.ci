@@ -1,0 +1,4 @@
+// Hello.ci
+mainmodule Hello {
+  mainchare Main { entry Main(CkArgMsg* m); };
+};
